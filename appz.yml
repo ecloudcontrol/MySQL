@@ -41,4 +41,4 @@
           vault: MYSQL_TRACKER_PASSWORD
         MYSQL_ECLOUDCONTROL_PASSWORD:
           vault: MYSQL_ECLOUDCONTROL_PASSWORD
-        revision : 43
+        revision : 1
